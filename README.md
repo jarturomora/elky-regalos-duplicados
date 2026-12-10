@@ -6,8 +6,6 @@ Código que acompaña al artículo del mismo nombre, en el que Elky, la mascota 
 
 Todo corre en tu máquina: Elasticsearch y Kibana en Docker, el OCR y los embeddings a través de la API de Jina AI.
 
-![Carta manuscrita dirigida a Papá Noel, escrita sobre fondo blanco. En la cabecera dice: Querido Papá Noel. El texto continúa: Soy Aarón y este año me he portado muy bien. Me gustaría que me trajeras: un coche teledirigido rojo, una pelota de fútbol de cuero y un reloj digital. Al final aparecen Muchas gracias y Aarón.](docs/carta_ejemplo.png)
-
 ## Requisitos
 
 - Docker en marcha.
