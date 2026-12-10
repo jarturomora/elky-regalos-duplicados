@@ -1,0 +1,12 @@
+# claves y entorno local
+.env
+elastic-start-local/
+.venv/
+
+# artefactos que genera el notebook
+cartas/
+Caveat.ttf
+
+# python / jupyter
+__pycache__/
+.ipynb_checkpoints/
