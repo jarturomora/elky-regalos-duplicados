@@ -1,10 +1,12 @@
 # Elky al rescate de Papá Noel y los Reyes Magos: cómo detectar regalos duplicados con OCR y búsqueda semántica
 
+![Dos renos delgados, Elky y Rodolfo, trabajan juntos en un escritorio frente a un monitor que muestra un panel de Kibana para comprobar regalos duplicados. Elky aparece sentado a la izquierda, tecleando en el portátil, mientras Rodolfo, sonriente y con una bufanda roja, se levanta a la derecha como si señalara la pantalla. Sobre el escritorio hay una taza con el logotipo de Elastic y varias cartas apiladas. En el monitor puede leerse DUPLICATE CHECK, SANTA CLAUS, REYES MAGOS y ENE DUPLICATE LETTER. La escena tiene un ambiente alegre y festivo, con un suelo en tonos cálidos y decoraciones navideñas en azul, verde y amarillo.](/resources/elky_rodolfo.jpg)
+
 Código que acompaña al artículo del mismo nombre, en el que Elky, la mascota de Elastic, ayuda a Papá Noel y a los Reyes Magos. Los niños escriben dos cartas, una a Papá Noel y otra a los Reyes Magos, y nadie sabe si están pidiendo lo mismo dos veces. Este notebook lee las cartas con OCR (`jina-ocr-v1`), guarda un documento por regalo en Elasticsearch con `semantic_text` y marca cada regalo de este año como `nuevo`, `repetido` (pedido a los dos destinatarios) o `historico` (pedido en un año anterior).
 
 Todo corre en tu máquina: Elasticsearch y Kibana en Docker, el OCR y los embeddings a través de la API de Jina AI.
 
-![Carta sintética de ejemplo](docs/carta_ejemplo.png)
+![Carta manuscrita dirigida a Papá Noel, escrita sobre fondo blanco. En la cabecera dice: Querido Papá Noel. El texto continúa: Soy Aarón y este año me he portado muy bien. Me gustaría que me trajeras: un coche teledirigido rojo, una pelota de fútbol de cuero y un reloj digital. Al final aparecen Muchas gracias y Aarón.](docs/carta_ejemplo.png)
 
 ## Requisitos
 

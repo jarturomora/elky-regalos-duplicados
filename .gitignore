@@ -11,3 +11,15 @@ Caveat.ttf
 __pycache__/
 .ipynb_checkpoints/
 .virtual_documents/
+
+# ficheros temporales de macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+.fseventsd
+.TemporaryItems
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
