@@ -10,3 +10,4 @@ Caveat.ttf
 # python / jupyter
 __pycache__/
 .ipynb_checkpoints/
+.virtual_documents/
