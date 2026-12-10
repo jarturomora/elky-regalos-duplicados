@@ -1,4 +1,4 @@
-# Elky al rescate de Papá Noel y los Reyes Magos: cómo detectar regalos duplicados con OCR y búsqueda semántica
+# Elky al rescate de Papá Noel y los Reyes Magos: cómo detectar regalos duplicados con Jina OCR y búsqueda semántica
 
 ![Dos renos delgados, Elky y Rodolfo, trabajan juntos en un escritorio frente a un monitor que muestra un panel de Kibana para comprobar regalos duplicados. Elky aparece sentado a la izquierda, tecleando en el portátil, mientras Rodolfo, sonriente y con una bufanda roja, se levanta a la derecha como si señalara la pantalla. Sobre el escritorio hay una taza con el logotipo de Elastic y varias cartas apiladas. En el monitor puede leerse DUPLICATE CHECK, SANTA CLAUS, REYES MAGOS y ENE DUPLICATE LETTER. La escena tiene un ambiente alegre y festivo, con un suelo en tonos cálidos y decoraciones navideñas en azul, verde y amarillo.](/resources/elky_rodolfo.jpg)
 
